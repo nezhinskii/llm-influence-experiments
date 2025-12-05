@@ -1,0 +1,53 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Data
+data/
+# Or if you use DVC, you might only ignore raw data and track metadata for other data
+# data/raw/ 
+# data/processed/
+
+# Models and checkpoints
+models/
+checkpoints/
+*.pkl
+*.bin
+*.pt
+*.pth
+*.h5
+
+# Experiment logs and results
+logs/
+wandb/  # Weights & Biases logs
+mlruns/ # MLflow logs
+tb_logs/ # TensorBoard logs
+*.csv   # May need to track some CSVs, so use with caution
+*.json  # May need to track some JSONs, so use with caution
+*.txt   # May need to track some TXTs, so use with caution
+
+# Notebook specific files
+.ipynb_checkpoints
+
+# IDE and OS specific files
+.idea/      # PyCharm
+.vscode/    # VS Code
+.DS_Store   # macOS
+Thumbs.db   # Windows
+
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# Distribution and packaging
+dist/
+build/
+*.egg-info/
+
+# Secret files (credentials, API keys, etc)
+secrets.json
+credentials.json
+config.py
+*.env 
